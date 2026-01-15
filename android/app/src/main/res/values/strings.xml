@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Distribusi HO</string>
+     <string name="distribusi_ho_default_channel" translatable="false">distribusi_ho_default_channel</string>
+
+</resources>
