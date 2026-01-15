@@ -24,4 +24,5 @@ keys/
 
 # Firebase
 android/app/google-services.json
-android/app/src/**/google-services.json
+android/app/src/google-services*.json
+
